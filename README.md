@@ -1,32 +1,18 @@
-# React + TypeScript + Vite
+# 이해했습니다!(아님) — AzasYu 프론트엔드
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+회의 내용과 결정 사항을 돌아보고, 구성원이 내용을 어떻게 이해했는지 확인하는 팀 프로젝트입니다. 회의가 끝난 뒤 결정된 내용과 다음에 할 일이 모호했던 경험에서 출발했습니다.
 
-Currently, two official plugins are available:
+이 저장소는 개인 포크입니다. 서비스 전체 소개와 팀의 실행 안내는 [팀 프론트엔드 저장소](https://github.com/Likelion-YeungNam-Univ/14th-AzasYu-FE)를 참고하세요.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 담당 역할
 
-## React Compiler
+기획·백엔드 팀원과 협업해 React와 Vite로 서비스의 주요 화면과 기능을 구현했습니다. 이 포크의 기본 브랜치는 React, TypeScript, Vite 구성을 사용합니다.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 로컬 실행
 
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `oxlint-tsgolint` and editing `.oxlintrc.json`:
-
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
+```bash
+npm ci
+npm run dev
 ```
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+빌드는 `npm run build`로 실행합니다. 서비스 전체 흐름을 확인할 때는 위 팀 저장소의 연동 안내를 확인하세요.
